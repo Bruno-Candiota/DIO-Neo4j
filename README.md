@@ -73,7 +73,9 @@ banco antes de executar.
 6. Script de modelagem e carga (Cypher)
 A propriedade numérica vezes registra a quantidade de reproduções
 informada no exemplo.
-// Usuário Bruno e sua escuta
+
+ Usuário Bruno e sua escuta
+
 MERGE (bruno:Usuario {id: 3635})
 SET bruno.nome = 'Bruno'
 MERGE (musica1:Musica {titulo: "It's My Life"})
@@ -85,6 +87,7 @@ MERGE (musica1)-[:INTERPRETADA_POR]->(artista1)
 MERGE (musica1)-[:PERTENCE_A]->(genero1);
 
 // Usuária Maria e sua escuta
+
 MERGE (maria:Usuario {id: 3636})
 SET maria.nome = 'Maria'
 MERGE (musica2:Musica {titulo: 'Love Again'})
@@ -118,26 +121,23 @@ RETURN m.titulo AS Musica,
        a.nome AS Artista,
        g.nome AS Genero;
 
-
-7.4 Que outras músicas do mesmo gênero podem ser sugeridas a Bruno?
-MATCH (u:Usuario {nome: 'Bruno'})-[:ESCUTOU]->(ouvida:Musica)
-MATCH (ouvida)-[:PERTENCE_A]->(g:Genero)<-[:PERTENCE_A]-(sugestao:Musica)
-WHERE NOT (u)-[:ESCUTOU]->(sugestao)
-MATCH (sugestao)-[:INTERPRETADA_POR]->(a:Artista)
-RETURN DISTINCT sugestao.titulo AS recomendacao,
-       a.nome AS artista, g.nome AS genero;
        
 Limitação da amostra: há apenas uma música por gênero. Portanto, a
 consulta de recomendação pode retornar zero sugestões. Isso é esperado;
 adicione mais músicas do mesmo gênero para testar essa regra.
 
-7.5 Como visualizar o padrão completo?
+7.4 Como visualizar o padrão completo?
 MATCH (u:Usuario)-[e:ESCUTOU]->(m:Musica)
 OPTIONAL MATCH (m)-[r1:INTERPRETADA_POR]->(a:Artista)
 OPTIONAL MATCH (m)-[r2:PERTENCE_A]->(g:Genero)
 RETURN u, e, m, r1, a, r2, g;
+
+
 Para visualizar o esquema do banco:
 CALL db.schema.visualization();
+
+<img width="1084" height="625" alt="visualisation (1)" src="https://github.com/user-attachments/assets/8bd76368-26d0-4432-a36b-9b228f36485f" />
+
 
 8. Dataset e carga por CSV
 Os arquivos da pasta data/ contêm os dados em formato tabular. Para
