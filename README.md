@@ -10,13 +10,15 @@ Tecnologia: Neo4j
 Linguagem de consulta: Cypher
 
 1. Contexto do problema
+   
 Em uma plataforma musical, usuários escutam faixas, acompanham artistas
 e demonstram preferências por gêneros. O desafio é representar essas
 informações e percorrer suas conexões para responder perguntas como:
 quais músicas uma pessoa escutou, quem interpreta cada faixa, a qual
 gênero ela pertence e que outras músicas podem ser sugeridas?
 
-3. Por que utilizar grafos?
+2. Por que utilizar grafos?
+   
 O Neo4j foi escolhido porque o problema é centrado nas relações entre
 entidades. Nós representam usuários, músicas, artistas e gêneros;
 relacionamentos representam as interações e associações; propriedades
@@ -24,7 +26,7 @@ armazenam informações como nome, identificador e quantidade de
 reproduções. O modelo permite percorrer conexões diretamente, sem
 depender de várias junções entre tabelas.
 
-5. Modelo do grafo
+3. Modelo do grafo
 O diagrama abaixo representa a modelagem visual inicial: Bruno escutou
 "It's My Life", de Bon Jovi, associada ao Rock; Maria escutou "Love
 Again", de Dua Lipa, associada ao Pop.
@@ -62,7 +64,7 @@ diferente para cada música, artista ou gênero.
     ├── 02_consultas.cypher
     └── 03_carga_csv.cypher
     
-6. Como executar:
+5. Como executar:
    
 1. Crie uma instância no Neo4j Aura ou inicie um banco local no Neo4j
    Desktop.
@@ -152,7 +154,6 @@ CALL db.schema.visualization();
 - Avaliar a qualidade das recomendações com métricas simples.
  
   9. Conclusão
-  10. 
 O projeto demonstra fundamentos de modelagem em grafos com Neo4j:
 criação de nós, relacionamentos, propriedades e consultas Cypher. A
 amostra é pequena e didática. Com mais dados e novas regras, o modelo
