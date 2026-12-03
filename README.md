@@ -149,6 +149,8 @@ CALL db.schema.visualization();
 - Criar recomendações com base em gêneros, artistas em comum e
   usuários com gostos semelhantes.
 - Avaliar a qualidade das recomendações com métricas simples.
+
+  
   9. Conclusão
 O projeto demonstra fundamentos de modelagem em grafos com Neo4j:
 criação de nós, relacionamentos, propriedades e consultas Cypher. A
