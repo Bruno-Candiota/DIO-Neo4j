@@ -142,6 +142,7 @@ CALL db.schema.visualization();
 <img width="1084" height="625" alt="visualisation (1)" src="https://github.com/user-attachments/assets/8bd76368-26d0-4432-a36b-9b228f36485f" />
 
 8. Próximas melhorias
+   
 - Ampliar o dataset com mais usuários, músicas, artistas e gêneros.
 - Adicionar relacionamentos :CURTIU e :SEGUE.
 - Registrar a data das escutas para analisar hábitos ao longo do
@@ -149,9 +150,9 @@ CALL db.schema.visualization();
 - Criar recomendações com base em gêneros, artistas em comum e
   usuários com gostos semelhantes.
 - Avaliar a qualidade das recomendações com métricas simples.
-
-  
+ 
   9. Conclusão
+  10. 
 O projeto demonstra fundamentos de modelagem em grafos com Neo4j:
 criação de nós, relacionamentos, propriedades e consultas Cypher. A
 amostra é pequena e didática. Com mais dados e novas regras, o modelo
