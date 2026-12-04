@@ -126,7 +126,6 @@ RETURN m.titulo AS Musica,
        a.nome AS Artista,
        g.nome AS Genero;
 
-       
 Limitação da amostra: há apenas uma música por gênero. Portanto, a
 consulta de recomendação pode retornar zero sugestões. Isso é esperado;
 adicione mais músicas do mesmo gênero para testar essa regra.
